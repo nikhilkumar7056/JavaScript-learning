@@ -115,15 +115,19 @@ const user1 = {
 // changeName(user2);
 
 // console.log(user2.name)
-function changeName(user1){
-    user1= {
-        name: "NIKHIL"
-    }
+function changeName(user1) {
+    // user1 = {
+    user1.name = "NIKHIL"
+    // }
 }
 
 console.log(user1.name);
 
-const user2={
+const user2 = {
     name: "KUMSR"
 }
+console.log(user2.name)
+changeName(user2)
 
+console.log(user2.name);
+console.log(user1.name);
