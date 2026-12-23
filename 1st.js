@@ -1,3 +1,20 @@
+<<<<<<< codespace-organic-happiness-x5wvqw5vgpjqh6r46
+let a = 22;
+let b = 2;
+let c = 4;
+console.log(a + b + c);
+if (0 === {}) {
+    console.log("a");
+}
+if (0 === []) {
+    console.log("b");
+}
+if (0 === null) {
+    console.log("c");
+} if (0 === undefined) {
+    console.log("d");
+}
+=======
 // const name = "Nikhil";
 // const age = 22;
 // const city = "karnal";
@@ -64,3 +81,4 @@ console.log(c)
 var a = 12;
 let b = 12;
 const c = 12;
+>>>>>>> main
